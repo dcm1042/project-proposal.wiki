@@ -1,5 +1,7 @@
 Welcome to the project-proposal wiki!
-Every online service has a key demographic they intend to tailor their service to. I will be attempting to see if Netflix as a service favors one genra of movies and tv over others to determine what type of movie fan the service is most tailored to. 
+Every online service has a key demographic they intend to tailor their service to.
+I will be attempting to see if Netflix as a service favors one genra of movies and tv over others to determine
+what type of movie fan the service is most tailored to. 
 
 Objective
 this project will 
