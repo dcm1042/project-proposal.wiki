@@ -5,9 +5,9 @@ what type of movie fan the service is most tailored to.
 
 Objective
 this project will 
-* identify witch genre has the most(and least) number of movie and tv titles.
+* identify witch genres has the most(and least) number of movie and tv titles.
 * what movie genre has the most(and least) total runtime(I have to specify movies here because the dataset I found measures tv shows in seasons instead of minutes)
-
+* what rating bracket has the most titles and runtime.
 Approach
 my project will be using a dataset of all movies and tv shows on Netflix (as of 2019) found at https://www.kaggle.com/shivamb/netflix-shows
 I will have to have the program loop through the data set and create a list of lists representing the movie data i want so i only have to read the file once. Then I will have to run a method that will tell me the most and least watched genre. then i will print that data then do the same for the method that calculates runtime.
